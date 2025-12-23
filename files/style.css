@@ -1,0 +1,500 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cabin:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;1,600&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+     font-family: "Montserrat", sans-serif;
+}
+body{
+    background-color: #000000;
+    overflow-x: hidden; /* ensure no horizontal scrolling */
+}
+
+/* Navigation bar styles */
+#navigation-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    padding-top: 41px; /* top margin for navigation bar */
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo img{ /* keep image size as authored */
+    display: block;
+}
+
+.logo span{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 100%;
+    color: #FFFFFF;
+    margin-left: 8px;
+}
+
+/* Push links 241px from the logo */
+#links{
+    display: flex;
+    margin-left: 241px;
+    gap: 33px; /* spacing between links */
+    align-items: center;
+}
+
+#links li a{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+.contact{
+    margin-left: 225px; /* space between links and contact */
+}
+
+.contact a{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+.contact a i{ /* ensure icon color remains white */
+    color: #FFFFFF;
+}
+
+/* Navigation bar styles */
+#navigation-bar{
+    display: flex;
+    align-items: center;
+    padding-top: 41px; /* top margin for navigation bar */
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo span{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+#links{
+    display: flex;
+    gap: 33px; /* spacing between links */
+    margin-left: 241px; /* space from logo to links */
+}
+
+#links li a{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+
+.contact{
+    margin-left: 225px; /* space from links to contact */
+}
+.contact a{
+    border: 1px solid #FFFFFF54;
+    padding: 6px 10px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+/* Hero Section */
+
+#hero-section{
+    display: flex;
+    margin-top: 116px;
+    gap: 66px;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+}
+h1{
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+
+.h1-span{
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #E1A421;
+}
+
+.span-uiux{
+    margin-top: 15px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    display: inline-block;
+    width: fit-content;
+}
+
+.para-hero{
+    margin-top: 42px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    width: 461px;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 160%;
+     color:  #FFFFFF54;
+}
+#SATA{
+font-family: 'Montserrat', sans-serif;
+font-weight: 400;
+font-style: normal;
+font-size: 16px;
+color: #FFFFFF;
+line-height: 166%;
+letter-spacing: 0%;
+
+}
+.off-btn{
+    margin-top: 59px;
+    position: relative;
+    right: 10px;
+}
+.dot-img{
+    position: relative;
+    left: 25px;
+    bottom: 10px;
+}
+.profile-hero{
+    width: 339px;
+    height: 342px;
+    
+}
+
+.white-circle{
+    position: absolute;
+    width: 285px;
+    height: 297px;
+    top: 218px;
+    left: 849px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    opacity: 1;
+}
+
+.blue-circle{
+    position: absolute;
+    width: 285px;
+    height: 284px;
+    top: 238px;
+    left: 840px;
+    border-radius: 50%;
+    background: #4169E1;
+    opacity: 1;
+}
+
+.profile{
+    position: absolute;
+    width: 339px;
+    height: 342px;
+    top: 180px;
+    left: 778px;
+}
+
+.profile img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Experience label (Figma) */
+.expeince{
+    position: absolute;
+    width: auto;
+    height: 38px;
+    top: 621px;
+    left: 235px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 203px;
+    pointer-events: none;
+}
+.expeince h3{
+    margin: 0;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 32px;
+    line-height: 100%;
+    color: #FFFFFF;
+    white-space: nowrap;
+}
+.blue-line{
+    width: 433px;
+    height: 24px;
+    background: linear-gradient(90deg, #000000 0%, #00C2FF 100%);
+    border-radius: 17px;
+    opacity: 1;
+}
+
+/* Blue Glow Elements */
+.blue-glow1{
+    position: absolute;
+    width: 500px;
+    height: 400px;
+    top: 150px;
+    left: -100px;
+    opacity: 0.5;
+    filter: blur(80px);
+}
+
+.blue-glow1::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(ellipse 70% 60% at 35% 45%, rgba(0, 194, 255, 0.8) 0%, rgba(0, 194, 255, 0.4) 30%, transparent 70%);
+    border-radius: 25% 75% 65% 35% / 40% 45% 55% 60%;
+    backdrop-filter: blur(247.8px);
+}
+
+.blue-glow1::after{
+    content: '';
+    position: absolute;
+    width: 85%;
+    height: 90%;
+    top: 5%;
+    left: 8%;
+    background: radial-gradient(ellipse 80% 70% at 50% 55%, rgba(0, 194, 255, 0.5) 0%, rgba(0, 194, 255, 0.1) 40%, transparent 75%);
+    border-radius: 45% 55% 30% 70% / 60% 35% 65% 40%;
+    filter: blur(20px);
+}
+
+.blue-glow2{
+    position: absolute;
+    width: 480px;
+    height: 420px;
+    top: 120px;
+    left: 1020px;
+    opacity: 0.5;
+    filter: blur(90px);
+}
+
+.blue-glow2::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(ellipse 75% 65% at 60% 40%, rgba(0, 194, 255, 0.8) 0%, rgba(0, 194, 255, 0.4) 35%, transparent 70%);
+    border-radius: 75% 25% 40% 60% / 55% 50% 50% 45%;
+    backdrop-filter: blur(247.8px);
+}
+
+.blue-glow2::after{
+    content: '';
+    position: absolute;
+    width: 90%;
+    height: 88%;
+    top: 6%;
+    right: 5%;
+    background: radial-gradient(ellipse 85% 75% at 45% 50%, rgba(0, 194, 255, 0.5) 0%, rgba(0, 194, 255, 0.15) 45%, transparent 75%);
+    border-radius: 30% 70% 65% 35% / 45% 60% 40% 55%;
+    filter: blur(25px);
+}
+
+
+/* skill section */
+/* Layout & Background */
+.skills-section {
+  width: 847px; /* */
+  height: auto;
+  min-height: 262px;
+  position: absolute;
+  top: 779px; /* */
+  left: 251px; /* */
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Montserrat', sans-serif;
+  opacity: 1;
+}
+
+/* Layered Heading Styling */
+.skills-header {
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+  width: 100%;
+}
+
+.heading-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+  margin-bottom: 5px;
+}
+
+.heading-bg {
+  position: absolute;
+  font-size: 36px;
+  font-weight: 500;
+  font-family: 'Bebas Neue', sans-serif;
+  color: #FFAD00; /* */
+  opacity: 0.2; /* Ghosted background effect */
+  margin: 0;
+  top: -5px;
+}
+
+.heading-main {
+  position: relative;
+  font-size: 32px;
+  font-weight: 400;
+  color: #FFFFFF; /* */
+  font-family: 'Bebas Neue', sans-serif;
+  margin: 0;
+  z-index: 2;
+}
+
+.skills-subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 166%; /* */
+  color: #FFFFFF;
+  text-transform: uppercase;
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+}
+
+/* Skill Cards */
+.skills-container {
+  display: flex;
+  gap: 24px;
+}
+
+.skill-card {
+  display: flex;
+  width: 250px;
+  height: 100px;
+  background: #FFFFFF;
+  position: relative;
+}
+
+.label-blue {
+  background-color: #00C2FF; /* */
+  color: #FFFFFF;
+  width: 45%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  position: relative;
+}
+
+/* Blue Pointer Triangle */
+.label-blue::after {
+  content: '';
+  position: absolute;
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-left: 10px solid #00C2FF;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  z-index: 10;
+}
+
+/* Circular Progress Area */
+.progress-area {
+  width: 55%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.svg-container {
+  position: relative;
+  width: 70px;
+  height: 70px;
+}
+
+svg {
+  transform: rotate(-90deg); /* Start progress at the top */
+}
+
+circle {
+  fill: none;
+  stroke-width: 8;
+}
+
+circle.bg {
+  stroke: #EEEEEE;
+}
+
+circle.progress {
+  stroke: #FFAD00; /* */
+  stroke-linecap: round; /* Matches rounded ends in design */
+  stroke-dasharray: 283; 
+  stroke-dashoffset: calc(283 - (283 * var(--percent)) / 100);
+}
+
+.percentage-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: 700;
+  font-size: 14px;
+  color: #000000;
+}
